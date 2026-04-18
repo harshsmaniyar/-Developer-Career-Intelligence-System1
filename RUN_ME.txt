@@ -1,0 +1,20 @@
+Integrated Anti-Resume App
+
+1. Open a terminal in this folder.
+2. Create a .env file from .env.example and add your keys.
+3. Install Python packages:
+
+   py -3.14 -m pip install -r requirements.txt
+
+4. Start the app:
+
+   py -3.14 -m uvicorn main:app --host 127.0.0.1 --port 8000
+
+5. Open:
+
+   http://127.0.0.1:8000
+
+Notes:
+- The frontend is already integrated into this backend.
+- The app works without live GitHub access by falling back to compatibility results.
+- For full live audit quality, add a valid GITHUB_TOKEN and internet access.
